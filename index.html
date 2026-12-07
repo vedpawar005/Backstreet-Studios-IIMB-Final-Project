@@ -1,0 +1,1537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Backstreet Studios — Late-Night Gaming, Pool &amp; PS5 Lounges | Churchgate, Mumbai</title>
+  <meta
+    name="description"
+    content="Backstreet Studios near Churchgate A4 exit, Mumbai. 16 High-FPS PC rigs, 5 dedicated 4K PS5 lounges, and 2 full-size pool tables. Open daily 12:00 PM – 4:00 AM IST."
+  >
+  <meta name="theme-color" content="#111214">
+
+  <!-- Google Fonts: Space Grotesk, Silkscreen, Plus Jakarta Sans, Space Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Silkscreen:wght@400;700&family=Space+Grotesk:wght@500;600;700&family=Space+Mono:wght@400;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Modular Arcade Noir Stylesheets -->
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- CRT Power-On & Channel-Switch Overlay (z-index: 9999) -->
+  <div id="crt-boot-overlay" class="crt-boot-overlay" aria-hidden="true" hidden>
+    <div class="crt-shutter crt-shutter-top"></div>
+    <div class="crt-shutter crt-shutter-bottom"></div>
+    <div class="crt-screen-aperture">
+      <div class="crt-phosphor-flash"></div>
+      <div class="crt-rgb-split"></div>
+    </div>
+    <div class="crt-static-burst"></div>
+    <div class="crt-beam"></div>
+    <div class="crt-overlay-scanlines"></div>
+  </div>
+  <script>
+    (function(){try{if(!(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)&&!sessionStorage.getItem('backstreet_crt_booted')){var o=document.getElementById('crt-boot-overlay');if(o){o.hidden=false;o.classList.add('is-preboot');}}}catch(_e){}})();
+  </script>
+
+  <!-- Ultra-Subtle CRT Scanlines Overlay -->
+  <div class="crt-scanlines" aria-hidden="true"></div>
+
+  <!-- ======================================================================
+       PERSISTENT TOP NAVBAR
+       ====================================================================== -->
+  <header class="site-nav" role="banner">
+    <div class="container nav-inner">
+      <a href="#top" class="brand-link" aria-label="Backstreet Studios Home">
+        <img
+          src="assets/images/Logo_no_BG.jpg"
+          alt="Backstreet Studios"
+          class="brand-logo"
+          width="140"
+          height="36"
+        >
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#zones" class="nav-link" data-nav-target="zones">
+          <span class="nav-cursor" aria-hidden="true">▶</span>Zones
+        </a>
+        <a href="#system" class="nav-link" data-nav-target="system">
+          <span class="nav-cursor" aria-hidden="true">▶</span>Rates &amp; Games
+        </a>
+        <a href="#gallery" class="nav-link" data-nav-target="gallery">
+          <span class="nav-cursor" aria-hidden="true">▶</span>Gallery
+        </a>
+        <a href="#arcade" class="nav-link" data-nav-target="arcade">
+          <span class="nav-cursor" aria-hidden="true">▶</span>Arcade
+        </a>
+        <a href="#book" class="nav-link" data-nav-target="book">
+          <span class="nav-cursor" aria-hidden="true">▶</span>Book
+        </a>
+      </nav>
+
+      <div class="nav-right">
+        <button
+          type="button"
+          id="ist-status-pill"
+          class="status-pill"
+          data-state="open"
+          aria-live="polite"
+          title="Live Churchgate Studio Status (IST) — Click to switch After-Hours channel"
+        >
+          <span class="status-beacon" aria-hidden="true"></span>
+          <span id="ist-status-text">OPEN NOW <span class="status-text-long">• TIL 4 AM</span></span>
+        </button>
+
+        <a href="#book" class="btn btn-primary nav-cta" data-sfx="click">BOOK SLOT</a>
+
+        <button
+          type="button"
+          id="nav-menu-toggle"
+          class="nav-menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-nav-drawer"
+          aria-label="Toggle navigation menu"
+        >
+          ≡
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <nav id="mobile-nav-drawer" class="mobile-drawer" aria-label="Mobile Navigation" hidden>
+    <a href="#zones" class="nav-link"><span class="nav-cursor">▶</span>02 / Zones</a>
+    <a href="#system" class="nav-link"><span class="nav-cursor">▶</span>03 / Rates &amp; Games</a>
+    <a href="#gallery" class="nav-link"><span class="nav-cursor">▶</span>04 / Gallery</a>
+    <a href="#reviews" class="nav-link"><span class="nav-cursor">▶</span>05 / Reviews (5.0 ★)</a>
+    <a href="#arcade" class="nav-link"><span class="nav-cursor">▶</span>06 / Arcade &amp; Squad</a>
+    <a href="#book" class="nav-link"><span class="nav-cursor">▶</span>07 / Book &amp; Radar</a>
+  </nav>
+
+  <!-- ======================================================================
+       RIGHT-EDGE PAC-MAN SCROLL RAIL (Desktop >= 960px)
+       ====================================================================== -->
+  <aside class="pacman-rail" aria-label="Level Scroll Navigation">
+    <div id="pacman-track" class="pacman-track">
+      <div id="pacman-chomper" class="pacman-chomper" aria-hidden="true">
+        <svg viewBox="0 0 11 11" shape-rendering="crispEdges" class="pixel-crisp">
+          <!-- Open Mouth Facing Down (glides downward eating dots) -->
+          <g class="pac-mouth-open" fill="#F4C430">
+            <rect x="3" y="0" width="5" height="1" />
+            <rect x="1" y="1" width="9" height="1" />
+            <rect x="1" y="2" width="9" height="1" />
+            <rect x="0" y="3" width="11" height="3" />
+            <rect x="0" y="6" width="4" height="2" />
+            <rect x="7" y="6" width="4" height="2" />
+            <rect x="1" y="8" width="2" height="2" />
+            <rect x="8" y="8" width="2" height="2" />
+            <rect x="3" y="3" width="1" height="1" fill="#111214" />
+          </g>
+          <!-- Closed Chomp Frame -->
+          <g class="pac-mouth-closed" fill="#F4C430">
+            <rect x="3" y="0" width="5" height="1" />
+            <rect x="1" y="1" width="9" height="2" />
+            <rect x="0" y="3" width="11" height="5" />
+            <rect x="1" y="8" width="9" height="2" />
+            <rect x="3" y="10" width="5" height="1" />
+            <rect x="3" y="3" width="1" height="1" fill="#111214" />
+          </g>
+        </svg>
+      </div>
+
+      <button type="button" class="rail-node is-active" data-rail-target="top" aria-label="Level 01 Start">
+        <span class="rail-dot"></span>
+        <span class="rail-tooltip">01 START</span>
+      </button>
+      <button type="button" class="rail-node" data-rail-target="zones" aria-label="Level 02 Zones">
+        <span class="rail-dot"></span>
+        <span class="rail-tooltip">02 ZONES</span>
+      </button>
+      <button type="button" class="rail-node" data-rail-target="system" aria-label="Level 03 System and Rates">
+        <span class="rail-dot"></span>
+        <span class="rail-tooltip">03 SYSTEM/RATES</span>
+      </button>
+      <button type="button" class="rail-node" data-rail-target="gallery" aria-label="Level 04 Gallery">
+        <span class="rail-dot"></span>
+        <span class="rail-tooltip">04 GALLERY</span>
+      </button>
+      <button type="button" class="rail-node" data-rail-target="reviews" aria-label="Level 05 Reviews">
+        <span class="rail-dot"></span>
+        <span class="rail-tooltip">05 REVIEWS</span>
+      </button>
+      <button type="button" class="rail-node" data-rail-target="arcade" aria-label="Level 06 Arcade and Squad">
+        <span class="rail-dot"></span>
+        <span class="rail-tooltip">06 ARCADE/SQUAD</span>
+      </button>
+      <button type="button" class="rail-node" data-rail-target="book" aria-label="Level 07 Book">
+        <span class="rail-dot"></span>
+        <span class="rail-tooltip">07 BOOK</span>
+      </button>
+    </div>
+  </aside>
+
+  <!-- ======================================================================
+       BOTTOM-LEFT PERSISTENT ARCADE HUD (Collapsible Pixel Drawer)
+       ====================================================================== -->
+  <div id="arcade-hud" class="arcade-hud" role="region" aria-label="Arcade HUD Controls">
+    <button
+      type="button"
+      id="hud-drawer-toggle"
+      class="hud-btn hud-toggle"
+      aria-expanded="false"
+      aria-controls="arcade-hud-tray"
+      title="Toggle Arcade HUD Controls (SFX, Mini-Game, After-Hours, CRT Power)"
+    >
+      <span id="hud-toggle-arrow" class="hud-toggle-arrow" aria-hidden="true">▸</span>
+      <span>HUD</span>
+    </button>
+
+    <div id="arcade-hud-tray" class="hud-tray" role="toolbar" aria-label="Arcade Tools" hidden>
+      <button
+        type="button"
+        id="hud-sfx-btn"
+        class="hud-btn hud-sfx"
+        aria-pressed="false"
+        title="Toggle 8-Bit Web Audio Sound Effects (Muted by Default)"
+      >
+        <span class="hud-icon" id="hud-sfx-icon" aria-hidden="true">
+          <!-- Crisp Pixel Muted Speaker SVG -->
+          <svg viewBox="0 0 12 12" width="14" height="14" shape-rendering="crispEdges">
+            <rect x="1" y="4" width="3" height="4" fill="currentColor" />
+            <rect x="4" y="3" width="1" height="6" fill="currentColor" />
+            <rect x="5" y="2" width="1" height="8" fill="currentColor" />
+            <rect x="8" y="4" width="1" height="1" fill="#E05A36" />
+            <rect x="9" y="5" width="1" height="2" fill="#E05A36" />
+            <rect x="10" y="4" width="1" height="1" fill="#E05A36" />
+            <rect x="8" y="7" width="1" height="1" fill="#E05A36" />
+            <rect x="10" y="7" width="1" height="1" fill="#E05A36" />
+          </svg>
+        </span>
+        <span id="hud-sfx-label">SFX<span class="hud-label-optional"> OFF</span></span>
+      </button>
+
+      <button
+        type="button"
+        id="hud-play-btn"
+        class="hud-btn"
+        title="Warp to Backstreet Stacker Mini-Game"
+      >
+        <span class="hud-icon" aria-hidden="true">
+          <svg viewBox="0 0 12 12" width="14" height="14" shape-rendering="crispEdges">
+            <rect x="5" y="1" width="2" height="2" fill="#E05A36" />
+            <rect x="5" y="3" width="2" height="4" fill="currentColor" />
+            <rect x="2" y="7" width="8" height="3" fill="currentColor" />
+            <rect x="1" y="9" width="10" height="2" fill="#F4C430" />
+          </svg>
+        </span>
+        <span>PLAY</span>
+      </button>
+
+      <button
+        type="button"
+        id="hud-afterhours-btn"
+        class="hud-btn hud-afterhours"
+        aria-pressed="false"
+        title="Toggle Late-Night After-Hours Mode (Auto 11 PM – 4 AM IST)"
+      >
+        <span class="hud-icon" aria-hidden="true">
+          <svg viewBox="0 0 12 12" width="14" height="14" shape-rendering="crispEdges">
+            <rect x="5" y="1" width="4" height="1" fill="currentColor" />
+            <rect x="3" y="2" width="3" height="2" fill="currentColor" />
+            <rect x="2" y="4" width="3" height="4" fill="currentColor" />
+            <rect x="3" y="8" width="3" height="2" fill="currentColor" />
+            <rect x="5" y="10" width="4" height="1" fill="currentColor" />
+            <rect x="8" y="8" width="2" height="2" fill="currentColor" />
+          </svg>
+        </span>
+        <span>4AM</span>
+      </button>
+
+      <button
+        type="button"
+        id="hud-crt-power-btn"
+        class="hud-btn hud-power"
+        aria-label="Replay CRT power-on boot animation"
+        title="Replay CRT Power-On Sequence (⏻)"
+      >
+        <span class="hud-icon" aria-hidden="true">
+          <svg viewBox="0 0 12 12" width="14" height="14" shape-rendering="crispEdges">
+            <rect x="5" y="1" width="2" height="5" fill="#E05A36" />
+            <rect x="2" y="3" width="2" height="1" fill="currentColor" />
+            <rect x="8" y="3" width="2" height="1" fill="currentColor" />
+            <rect x="1" y="4" width="2" height="4" fill="currentColor" />
+            <rect x="9" y="4" width="2" height="4" fill="currentColor" />
+            <rect x="2" y="8" width="2" height="2" fill="currentColor" />
+            <rect x="8" y="8" width="2" height="2" fill="currentColor" />
+            <rect x="3" y="9" width="6" height="2" fill="currentColor" />
+          </svg>
+        </span>
+      </button>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       MAIN CONTENT (7 LEVELS)
+       ====================================================================== -->
+  <main id="main-content">
+
+    <!-- ====================================================================
+         LEVEL 01: HERO — INTERACTIVE PIXEL LOUNGE VIGNETTE & RPG HUD
+         ==================================================================== -->
+    <section id="top" class="level-section hero-section" data-level="top">
+      <div class="hero-halo" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy-col">
+          <p id="hero-eyebrow" class="pixel-eyebrow hero-eyebrow hero-reveal">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span id="hero-eyebrow-text">CHURCHGATE A4 EXIT • LATE-NIGHT STUDIO</span>
+          </p>
+
+          <h1 id="hero-headline" class="hero-title hero-reveal hero-reveal-delay-1">
+            <span class="scramble-line" data-scramble="Late-Night Gaming.">Late-Night Gaming.</span>
+            <span class="scramble-line" data-scramble="Classic Pool.">Classic Pool.</span>
+            <span class="scramble-line accent-word" data-scramble="Zero Rush.">Zero Rush.</span>
+          </h1>
+
+          <p class="hero-intro hero-reveal hero-reveal-delay-2">
+            Mumbai’s late-night gaming cafe and pool parlor near Churchgate A4 exit.
+            16 high-FPS PC rigs, 5 dedicated 4K PS5 lounges, and 2 full-size pool tables — open daily until 4:00 AM.
+          </p>
+
+          <div class="hero-actions hero-reveal hero-reveal-delay-3">
+            <a href="#book" class="btn btn-primary" data-sfx="click">START BOOKING ▶</a>
+            <a href="#system" class="btn btn-outline" data-sfx="click">OPEN RATES.EXE</a>
+          </div>
+
+          <div class="hero-meta-strip hero-reveal hero-reveal-delay-3">
+            <span class="hero-meta-item"><strong>12 PM – 4 AM</strong> DAILY IST</span>
+            <span class="hero-meta-item"><strong>MOTI MAHAL</strong> NEAR A4 EXIT</span>
+            <span class="hero-meta-item"><strong>FROM ₹100</strong> / 30 MINS</span>
+          </div>
+        </div>
+
+        <!-- Right Column: Interactive Pixel Lounge Scene + RPG Status Bar -->
+        <div class="hero-vignette-col hero-reveal hero-reveal-delay-2">
+          <div class="os-window vignette-window">
+            <div class="os-titlebar">
+              <div class="os-title-left">
+                <span class="os-app-square is-emerald" aria-hidden="true"></span>
+                <span>LOUNGE_LIVE.SCN — CHURCHGATE</span>
+              </div>
+              <div class="os-chrome-controls" aria-hidden="true">
+                <span class="os-chrome-box">_</span>
+                <span class="os-chrome-box">□</span>
+                <span class="os-chrome-box">×</span>
+              </div>
+            </div>
+            <div class="os-body">
+              <div class="pixel-lounge-stage">
+                <canvas
+                  id="hero-pixel-canvas"
+                  class="pixel-crisp"
+                  aria-label="Interactive 8-bit pixel miniature of Backstreet Studios featuring PC arena, billiard table, and PS5 lounge. Tap or click to trigger pixel sparks."
+                ></canvas>
+                <span class="canvas-hint-chip">CLICK SCENE FOR SPARKS ✦</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- RPG Status Bar beneath canvas -->
+          <div class="rpg-hud-bar" aria-label="Studio Rating and Live Status">
+            <div class="rpg-stats-left">
+              <span class="rpg-lvl">LVL 5.0 ★</span>
+              <span class="rpg-divider" aria-hidden="true">|</span>
+              <span class="rpg-reviews-count">18 REVIEWS</span>
+              <span class="rpg-divider" aria-hidden="true">|</span>
+              <span class="rpg-hearts" aria-label="3 full health hearts">
+                <svg class="rpg-heart pixel-crisp" viewBox="0 0 9 8" shape-rendering="crispEdges" aria-hidden="true">
+                  <rect x="1" y="0" width="2" height="1" fill="currentColor" />
+                  <rect x="6" y="0" width="2" height="1" fill="currentColor" />
+                  <rect x="0" y="1" width="4" height="2" fill="currentColor" />
+                  <rect x="5" y="1" width="4" height="2" fill="currentColor" />
+                  <rect x="0" y="3" width="9" height="1" fill="currentColor" />
+                  <rect x="1" y="4" width="7" height="1" fill="currentColor" />
+                  <rect x="2" y="5" width="5" height="1" fill="currentColor" />
+                  <rect x="3" y="6" width="3" height="1" fill="currentColor" />
+                  <rect x="4" y="7" width="1" height="1" fill="currentColor" />
+                </svg>
+                <svg class="rpg-heart pixel-crisp" viewBox="0 0 9 8" shape-rendering="crispEdges" aria-hidden="true">
+                  <rect x="1" y="0" width="2" height="1" fill="currentColor" />
+                  <rect x="6" y="0" width="2" height="1" fill="currentColor" />
+                  <rect x="0" y="1" width="4" height="2" fill="currentColor" />
+                  <rect x="5" y="1" width="4" height="2" fill="currentColor" />
+                  <rect x="0" y="3" width="9" height="1" fill="currentColor" />
+                  <rect x="1" y="4" width="7" height="1" fill="currentColor" />
+                  <rect x="2" y="5" width="5" height="1" fill="currentColor" />
+                  <rect x="3" y="6" width="3" height="1" fill="currentColor" />
+                  <rect x="4" y="7" width="1" height="1" fill="currentColor" />
+                </svg>
+                <svg class="rpg-heart pixel-crisp" viewBox="0 0 9 8" shape-rendering="crispEdges" aria-hidden="true">
+                  <rect x="1" y="0" width="2" height="1" fill="currentColor" />
+                  <rect x="6" y="0" width="2" height="1" fill="currentColor" />
+                  <rect x="0" y="1" width="4" height="2" fill="currentColor" />
+                  <rect x="5" y="1" width="4" height="2" fill="currentColor" />
+                  <rect x="0" y="3" width="9" height="1" fill="currentColor" />
+                  <rect x="1" y="4" width="7" height="1" fill="currentColor" />
+                  <rect x="2" y="5" width="5" height="1" fill="currentColor" />
+                  <rect x="3" y="6" width="3" height="1" fill="currentColor" />
+                  <rect x="4" y="7" width="1" height="1" fill="currentColor" />
+                </svg>
+              </span>
+            </div>
+
+            <div id="rpg-speech-bubble" class="rpg-speech-bubble" aria-live="polite">
+              <span id="rpg-speech-text">OPEN TIL 4 AM!</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         LEVEL 02: FANNED-OUT ZONE CARDS (Interactive Pixel Playing Cards)
+         ==================================================================== -->
+    <section id="zones" class="level-section" data-level="zones">
+      <div class="container">
+        <div class="section-header reveal-item">
+          <div class="section-heading-group">
+            <p class="pixel-eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              LVL 02 // PICK YOUR ARENA
+            </p>
+            <h2 class="section-title">Three Zones. One Roof.</h2>
+            <p class="section-lead">
+              Hover a deck card to pull it straight, cycle live room views, or jump directly into the cost estimator.
+            </p>
+          </div>
+        </div>
+
+        <div id="zone-fan-grid" class="zone-fan-grid">
+          <!-- Card 01: POOL LOUNGE -->
+          <article class="zone-card reveal-item" data-zone="pool">
+            <header class="zone-card-head">
+              <div class="zone-card-tag">
+                <!-- Crisp 8-Bit Pixel 8-Ball Icon -->
+                <svg class="zone-icon-svg pixel-crisp" viewBox="0 0 12 12" shape-rendering="crispEdges" aria-hidden="true">
+                  <rect x="3" y="1" width="6" height="1" fill="#39C97B" />
+                  <rect x="2" y="2" width="8" height="1" fill="#39C97B" />
+                  <rect x="1" y="3" width="10" height="6" fill="#111214" />
+                  <rect x="2" y="2" width="8" height="8" fill="#111214" />
+                  <rect x="3" y="1" width="6" height="10" fill="#111214" />
+                  <rect x="3" y="1" width="6" height="1" fill="#39C97B" />
+                  <rect x="3" y="10" width="6" height="1" fill="#39C97B" />
+                  <rect x="1" y="3" width="1" height="6" fill="#39C97B" />
+                  <rect x="10" y="3" width="1" height="6" fill="#39C97B" />
+                  <rect x="4" y="4" width="4" height="4" fill="#F7F4E9" />
+                  <rect x="5" y="5" width="2" height="1" fill="#111214" />
+                  <rect x="5" y="7" width="2" height="1" fill="#111214" />
+                </svg>
+                <span>01 / POOL LOUNGE</span>
+              </div>
+              <button type="button" class="pixel-replay-btn" data-replay-zone="pool" title="Replay 8-Bit Decode">8-BIT</button>
+            </header>
+
+            <div class="pixel-media-frame pixel-media-target" data-zone-frame="pool">
+              <img
+                src="assets/images/Pool_6.jpeg"
+                alt="Racked billiard balls and cues on emerald felt at Backstreet Studios Pool Lounge"
+                class="focal-pool"
+                loading="lazy"
+              >
+              <canvas class="pixel-reveal-canvas" aria-hidden="true"></canvas>
+            </div>
+
+            <div class="zone-switcher-bar">
+              <span class="zone-photo-code" data-zone-code="pool">POOL_06.JPG</span>
+              <div class="pixel-dots" aria-label="Pool photo indicator">
+                <button type="button" class="pixel-dot-btn is-active" data-zone-switch="pool" data-photo-idx="0" aria-label="Pool photo 1"></button>
+              </div>
+            </div>
+
+            <div class="zone-card-body">
+              <span class="zone-spec-pill">2 FULL-SIZE TABLES</span>
+              <h3 class="zone-card-title">Pool Lounge</h3>
+              <p class="zone-card-desc">
+                Clean emerald felt, straight cues, and moody overhead lighting. Rack by the frame or lock a table till 4 AM.
+              </p>
+              <div class="zone-card-rate-row">
+                <span class="zone-rate-main mono-num">₹600 / hr</span>
+                <span class="zone-rate-sub mono-num">₹400/30m · ₹200/frame</span>
+              </div>
+              <button type="button" class="btn btn-outline zone-card-cta" data-estimate-zone="pool">
+                <span>ESTIMATE THIS ZONE</span>
+                <span aria-hidden="true">▶</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 02: PC ARENA -->
+          <article class="zone-card reveal-item reveal-delay-1" data-zone="pc">
+            <header class="zone-card-head">
+              <div class="zone-card-tag">
+                <!-- Crisp 8-Bit Pixel PC Tower Icon -->
+                <svg class="zone-icon-svg pixel-crisp" viewBox="0 0 12 12" shape-rendering="crispEdges" aria-hidden="true">
+                  <rect x="2" y="1" width="8" height="10" fill="#4EC5F1" />
+                  <rect x="3" y="2" width="6" height="8" fill="#111214" />
+                  <rect x="4" y="3" width="4" height="2" fill="#F4C430" />
+                  <rect x="4" y="6" width="4" height="2" fill="#E05A36" />
+                  <rect x="4" y="9" width="2" height="1" fill="#39C97B" />
+                  <rect x="7" y="9" width="1" height="1" fill="#4EC5F1" />
+                </svg>
+                <span>02 / PC ARENA</span>
+              </div>
+              <button type="button" class="pixel-replay-btn" data-replay-zone="pc" title="Replay 8-Bit Decode">8-BIT</button>
+            </header>
+
+            <div class="pixel-media-frame pixel-media-target" data-zone-frame="pc">
+              <img
+                src="assets/images/PC_3.jpeg"
+                alt="Row of amber-lit custom gaming PCs and Green Soul chairs at Backstreet Studios"
+                loading="lazy"
+              >
+              <canvas class="pixel-reveal-canvas" aria-hidden="true"></canvas>
+            </div>
+
+            <div class="zone-switcher-bar">
+              <span class="zone-photo-code" data-zone-code="pc">PC_03.JPG</span>
+              <div class="pixel-dots" role="group" aria-label="Switch PC Arena photos">
+                <button type="button" class="pixel-dot-btn is-active" data-zone-switch="pc" data-photo-idx="0" aria-label="PC Arena photo 1"></button>
+                <button type="button" class="pixel-dot-btn" data-zone-switch="pc" data-photo-idx="1" aria-label="PC Arena photo 2"></button>
+                <button type="button" class="pixel-dot-btn" data-zone-switch="pc" data-photo-idx="2" aria-label="PC Arena photo 3"></button>
+                <button type="button" class="pixel-dot-btn" data-zone-switch="pc" data-photo-idx="3" aria-label="PC Arena photo 4"></button>
+              </div>
+            </div>
+
+            <div class="zone-card-body">
+              <span class="zone-spec-pill">16 HIGH-FPS RIGS</span>
+              <h3 class="zone-card-title">High-FPS PC Arena</h3>
+              <p class="zone-card-desc">
+                16 amber-lit custom overhead towers, Green Soul gaming chairs, and sharp monitors built for 5-stacks and late-night ranked runs.
+              </p>
+              <div class="zone-card-rate-row">
+                <span class="zone-rate-main mono-num">₹150 / hr</span>
+                <span class="zone-rate-sub mono-num">₹100 / 30 mins</span>
+              </div>
+              <button type="button" class="btn btn-outline zone-card-cta" data-estimate-zone="pc">
+                <span>ESTIMATE THIS ZONE</span>
+                <span aria-hidden="true">▶</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 03: PS5 LOUNGES -->
+          <article class="zone-card reveal-item reveal-delay-2" data-zone="ps5">
+            <header class="zone-card-head">
+              <div class="zone-card-tag">
+                <!-- Crisp 8-Bit Pixel DualSense Icon -->
+                <svg class="zone-icon-svg pixel-crisp" viewBox="0 0 12 12" shape-rendering="crispEdges" aria-hidden="true">
+                  <rect x="2" y="3" width="8" height="4" fill="#F7F4E9" />
+                  <rect x="1" y="4" width="10" height="4" fill="#F7F4E9" />
+                  <rect x="1" y="8" width="3" height="2" fill="#F7F4E9" />
+                  <rect x="8" y="8" width="3" height="2" fill="#F7F4E9" />
+                  <rect x="4" y="4" width="4" height="2" fill="#1B1D20" />
+                  <rect x="4" y="4" width="4" height="1" fill="#4EC5F1" />
+                  <rect x="2" y="5" width="1" height="2" fill="#111214" />
+                  <rect x="9" y="5" width="1" height="1" fill="#E05A36" />
+                  <rect x="8" y="6" width="1" height="1" fill="#39C97B" />
+                </svg>
+                <span>03 / PS5 LOUNGES</span>
+              </div>
+              <button type="button" class="pixel-replay-btn" data-replay-zone="ps5" title="Replay 8-Bit Decode">8-BIT</button>
+            </header>
+
+            <div class="pixel-media-frame pixel-media-target" data-zone-frame="ps5">
+              <img
+                src="assets/images/PS5_1.jpeg"
+                alt="Backstreet Studios PS5 Lounges with plush navy loveseats, beanbags, and 4K screens"
+                loading="lazy"
+              >
+              <canvas class="pixel-reveal-canvas" aria-hidden="true"></canvas>
+            </div>
+
+            <div class="zone-switcher-bar">
+              <span class="zone-photo-code" data-zone-code="ps5">PS5_01.JPG</span>
+              <div class="pixel-dots" role="group" aria-label="Switch PS5 Lounge photos">
+                <button type="button" class="pixel-dot-btn is-active" data-zone-switch="ps5" data-photo-idx="0" aria-label="PS5 Lounge photo 1"></button>
+                <button type="button" class="pixel-dot-btn" data-zone-switch="ps5" data-photo-idx="1" aria-label="PS5 Lounge photo 2"></button>
+                <button type="button" class="pixel-dot-btn" data-zone-switch="ps5" data-photo-idx="2" aria-label="PS5 Lounge photo 3"></button>
+              </div>
+            </div>
+
+            <div class="zone-card-body">
+              <span class="zone-spec-pill">5 DEDICATED LOUNGES</span>
+              <h3 class="zone-card-title">PS5 Lounges</h3>
+              <p class="zone-card-desc">
+                Plush navy loveseats, terracotta &amp; yellow beanbags, 4K screens, and GTA 5 &amp; GTA 6 ready for couch sessions.
+              </p>
+              <div class="zone-card-rate-row">
+                <span class="zone-rate-main mono-num">₹300 / hr</span>
+                <span class="zone-rate-sub mono-num">₹200/30m · +₹100 pad/hr</span>
+              </div>
+              <button type="button" class="btn btn-outline zone-card-cta" data-estimate-zone="ps5">
+                <span>ESTIMATE THIS ZONE</span>
+                <span aria-hidden="true">▶</span>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         LEVEL 03: CASCADING RETRO OS DESKTOP — RATES, SPLIT BILL & GAMES
+         ==================================================================== -->
+    <section id="system" class="level-section" data-level="system">
+      <div class="container os-desktop-wrap">
+        <div class="section-header reveal-item">
+          <div class="section-heading-group">
+            <p class="pixel-eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              LVL 03 // ARCADE OS DESKTOP
+            </p>
+            <h2 class="section-title">Rates, Split Bill &amp; Games.</h2>
+            <p class="section-lead">
+              Transparent pricing down to the rupee. Calculate your squad’s exact per-person split and browse what’s installed.
+            </p>
+          </div>
+        </div>
+
+        <div class="os-cascade-top">
+          <!-- Window 1: RATES.EXE -->
+          <section class="os-window reveal-item" aria-labelledby="rates-win-title">
+            <div class="os-titlebar">
+              <div class="os-title-left">
+                <span class="os-app-square" aria-hidden="true"></span>
+                <span id="rates-win-title">RATES.EXE — OFFICIAL MENU</span>
+              </div>
+              <div class="os-chrome-controls" aria-hidden="true">
+                <span class="os-chrome-box">_</span>
+                <span class="os-chrome-box">□</span>
+                <span class="os-chrome-box">×</span>
+              </div>
+            </div>
+            <div class="os-body">
+              <div class="rate-group">
+                <div class="rate-group-head">
+                  <h3 class="rate-group-name">
+                    <span class="os-app-square is-emerald" aria-hidden="true"></span>
+                    POOL LOUNGE
+                  </h3>
+                  <span class="rate-group-cap">2 FULL-SIZE TABLES</span>
+                </div>
+                <ul class="rate-list mono-num">
+                  <li class="rate-row">
+                    <span class="rate-label">1 Hour</span>
+                    <span class="rate-leader" aria-hidden="true"></span>
+                    <span class="rate-price">₹600</span>
+                  </li>
+                  <li class="rate-row">
+                    <span class="rate-label">30 Mins</span>
+                    <span class="rate-leader" aria-hidden="true"></span>
+                    <span class="rate-price">₹400</span>
+                  </li>
+                  <li class="rate-row">
+                    <span class="rate-label">Per Frame (10 mins max)</span>
+                    <span class="rate-leader" aria-hidden="true"></span>
+                    <span class="rate-price">₹200</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="rate-group">
+                <div class="rate-group-head">
+                  <h3 class="rate-group-name">
+                    <span class="os-app-square is-blue" aria-hidden="true"></span>
+                    HIGH-FPS PC ARENA
+                  </h3>
+                  <span class="rate-group-cap">16 RIGS</span>
+                </div>
+                <ul class="rate-list mono-num">
+                  <li class="rate-row">
+                    <span class="rate-label">1 Hour (per rig)</span>
+                    <span class="rate-leader" aria-hidden="true"></span>
+                    <span class="rate-price">₹150</span>
+                  </li>
+                  <li class="rate-row">
+                    <span class="rate-label">30 Mins (per rig)</span>
+                    <span class="rate-leader" aria-hidden="true"></span>
+                    <span class="rate-price">₹100</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="rate-group">
+                <div class="rate-group-head">
+                  <h3 class="rate-group-name">
+                    <span class="os-app-square is-terracotta" aria-hidden="true"></span>
+                    PS5 LOUNGES
+                  </h3>
+                  <span class="rate-group-cap">5 LOUNGES · 4K</span>
+                </div>
+                <ul class="rate-list mono-num">
+                  <li class="rate-row">
+                    <span class="rate-label">1 Hour (per lounge)</span>
+                    <span class="rate-leader" aria-hidden="true"></span>
+                    <span class="rate-price">₹300</span>
+                  </li>
+                  <li class="rate-row">
+                    <span class="rate-label">30 Mins (per lounge)</span>
+                    <span class="rate-leader" aria-hidden="true"></span>
+                    <span class="rate-price">₹200</span>
+                  </li>
+                  <li class="rate-row">
+                    <span class="rate-label">Extra Controller (1 Hr)</span>
+                    <span class="rate-leader" aria-hidden="true"></span>
+                    <span class="rate-price">+₹100</span>
+                  </li>
+                  <li class="rate-row">
+                    <span class="rate-label">Extra Controller (30 Mins)</span>
+                    <span class="rate-leader" aria-hidden="true"></span>
+                    <span class="rate-price">+₹50</span>
+                  </li>
+                </ul>
+              </div>
+
+              <p class="rate-note">
+                OPEN DAILY 12:00 PM – 4:00 AM IST · WALK-INS WELCOME, WHATSAPP SLOTS RECOMMENDED POST 8 PM.
+              </p>
+            </div>
+          </section>
+
+          <!-- Window 2: SPLIT_BILL.APP -->
+          <section
+            id="split-bill-app"
+            class="os-window os-window-calc reveal-item reveal-delay-1"
+            aria-labelledby="calc-win-title"
+          >
+            <div class="os-titlebar">
+              <div class="os-title-left">
+                <span class="os-app-square is-blue" aria-hidden="true"></span>
+                <span id="calc-win-title">SPLIT_BILL.APP — COST ESTIMATOR</span>
+              </div>
+              <div class="os-chrome-controls" aria-hidden="true">
+                <span class="os-chrome-box">_</span>
+                <span class="os-chrome-box">□</span>
+                <span class="os-chrome-box">×</span>
+              </div>
+            </div>
+
+            <div class="os-body">
+              <div class="calc-stack">
+                <!-- Zone Selector -->
+                <div>
+                  <div class="calc-field-label">
+                    <span>01. SELECT ZONE</span>
+                  </div>
+                  <div class="calc-tabs" role="group" aria-label="Select gaming zone">
+                    <button type="button" class="seg-btn" data-calc-zone="pool" aria-pressed="false">POOL</button>
+                    <button type="button" class="seg-btn" data-calc-zone="pc" aria-pressed="false">PC ARENA</button>
+                    <button type="button" class="seg-btn is-active" data-calc-zone="ps5" aria-pressed="true">PS5 LOUNGE</button>
+                  </div>
+                </div>
+
+                <!-- Duration Selector -->
+                <div>
+                  <div class="calc-field-label">
+                    <span>02. DURATION</span>
+                  </div>
+                  <div class="calc-tabs duration-tabs" role="group" aria-label="Select session duration">
+                    <button type="button" class="seg-btn duration-btn" data-calc-duration="30m" aria-pressed="false">30M</button>
+                    <button type="button" class="seg-btn duration-btn is-active" data-calc-duration="1h" aria-pressed="true">1H</button>
+                    <button type="button" class="seg-btn duration-btn" data-calc-duration="2h" aria-pressed="false">2H</button>
+                    <button type="button" class="seg-btn duration-btn" data-calc-duration="3h" aria-pressed="false">3H</button>
+                    <button type="button" class="seg-btn duration-btn" data-calc-duration="frame" aria-pressed="false" hidden>FRAME</button>
+                  </div>
+                </div>
+
+                <!-- Quantity + Extra Controllers (PS5 ONLY) + Split Squad -->
+                <div class="calc-stepper-grid">
+                  <div>
+                    <div class="calc-field-label">
+                      <span id="calc-units-label">LOUNGES (1–5)</span>
+                    </div>
+                    <div class="stepper-control">
+                      <button type="button" id="calc-units-minus" class="stepper-btn" aria-label="Decrease quantity">−</button>
+                      <span id="calc-units-val" class="stepper-val mono-num">1</span>
+                      <button type="button" id="calc-units-plus" class="stepper-btn" aria-label="Increase quantity">+</button>
+                    </div>
+                  </div>
+
+                  <!-- CRITICAL: Hidden completely whenever Pool or PC Arena is selected -->
+                  <div id="calc-extra-controllers-wrap">
+                    <div class="calc-field-label">
+                      <span>EXTRA CONTROLLERS (0–3)</span>
+                    </div>
+                    <div class="stepper-control">
+                      <button type="button" id="calc-extra-minus" class="stepper-btn" aria-label="Decrease extra controllers">−</button>
+                      <span id="calc-extra-val" class="stepper-val mono-num">0</span>
+                      <button type="button" id="calc-extra-plus" class="stepper-btn" aria-label="Increase extra controllers">+</button>
+                    </div>
+                  </div>
+
+                  <div>
+                    <div class="calc-field-label">
+                      <span>SPLIT SQUAD (1–16)</span>
+                    </div>
+                    <div class="stepper-control">
+                      <button type="button" id="calc-squad-minus" class="stepper-btn" aria-label="Decrease friends splitting bill">−</button>
+                      <span id="calc-squad-val" class="stepper-val mono-num">4</span>
+                      <button type="button" id="calc-squad-plus" class="stepper-btn" aria-label="Increase friends splitting bill">+</button>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Itemized Receipt & Glowing Split Readout -->
+                <div class="calc-receipt" aria-live="polite">
+                  <div id="calc-receipt-lines" class="receipt-lines"></div>
+                  <div class="receipt-totals">
+                    <div>
+                      <span class="receipt-metric-label">ESTIMATED TOTAL</span>
+                      <div id="calc-total-val" class="receipt-total-val mono-num">₹300</div>
+                    </div>
+                    <div class="receipt-split-box">
+                      <span class="receipt-metric-label">PER PERSON SPLIT</span>
+                      <div id="calc-split-val" class="receipt-split-val mono-num">₹75</div>
+                      <span id="calc-split-sub" class="receipt-split-sub">PER PERSON · SPLIT BY 4 FRIENDS</span>
+                    </div>
+                  </div>
+                </div>
+
+                <button type="button" id="calc-lock-in-btn" class="btn btn-primary">
+                  LOCK IN SETUP ▶
+                </button>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <!-- Window 3: GAMES_LIB.SYS -->
+        <section class="os-window os-window-games reveal-item reveal-delay-2" aria-labelledby="games-win-title">
+          <div class="os-titlebar">
+            <div class="os-title-left">
+              <span class="os-app-square is-terracotta" aria-hidden="true"></span>
+              <span id="games-win-title">GAMES_LIB.SYS — WHAT’S INSTALLED?</span>
+            </div>
+            <div class="os-chrome-controls" aria-hidden="true">
+              <span class="os-chrome-box">_</span>
+              <span class="os-chrome-box">□</span>
+              <span class="os-chrome-box">×</span>
+            </div>
+          </div>
+
+          <div class="os-body">
+            <div class="games-toolbar">
+              <div class="filter-bar" role="group" aria-label="Filter installed games">
+                <button type="button" class="filter-btn is-active" data-game-filter="ALL">ALL</button>
+                <button type="button" class="filter-btn" data-game-filter="PS5">PS5</button>
+                <button type="button" class="filter-btn" data-game-filter="PC">PC</button>
+                <button type="button" class="filter-btn" data-game-filter="CO-OP">CO-OP</button>
+              </div>
+              <span id="games-count-readout" class="games-count mono-num">14 TITLES READY</span>
+            </div>
+
+            <div id="games-directory" class="games-directory" aria-live="polite">
+              <!-- Populated from js/data.js GAMES_LIBRARY -->
+            </div>
+
+            <button type="button" id="request-preload-btn" class="games-command-bar">
+              <span>&gt; MISSING A GAME? CLICK TO REQUEST PRE-LOAD<span class="terminal-caret" aria-hidden="true"></span></span>
+              <span class="mono-num">[BOOK.EXE ▶]</span>
+            </button>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         LEVEL 04: PIXEL-TO-HD GALLERY
+         ==================================================================== -->
+    <section id="gallery" class="level-section" data-level="gallery">
+      <div class="container">
+        <div class="section-header reveal-item">
+          <div class="section-heading-group">
+            <p class="pixel-eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              LVL 04 // VISUAL ARCHIVE
+            </p>
+            <h2 class="section-title">Inside Backstreet.</h2>
+            <p class="section-lead">
+              Real rooms, zero stock renders. Every frame decodes from 8-bit blocks to razor-sharp HD on scroll.
+            </p>
+          </div>
+
+          <div class="gallery-controls">
+            <div class="filter-bar" role="group" aria-label="Filter gallery photos">
+              <button type="button" class="filter-btn is-active" data-gallery-filter="all">ALL</button>
+              <button type="button" class="filter-btn" data-gallery-filter="pool">POOL</button>
+              <button type="button" class="filter-btn" data-gallery-filter="pc">PC</button>
+              <button type="button" class="filter-btn" data-gallery-filter="ps5">PS5</button>
+            </div>
+            <button
+              type="button"
+              id="gallery-8bit-toggle"
+              class="toggle-8bit-btn"
+              aria-pressed="false"
+            >
+              8-BIT PREVIEW
+            </button>
+          </div>
+        </div>
+
+        <div id="gallery-grid" class="gallery-grid" data-filter="all">
+          <!-- Populated cleanly from js/data.js GALLERY_ITEMS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         LEVEL 05: 5.0 ★ SOCIAL PROOF
+         ==================================================================== -->
+    <section id="reviews" class="level-section" data-level="reviews">
+      <div class="container">
+        <div class="reviews-top-grid reveal-item">
+          <div class="rating-hero-block">
+            <p class="pixel-eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              LVL 05 // PLAYER RATINGS
+            </p>
+            <div class="rating-big-row">
+              <span id="rating-counter" class="rating-score-num">5.0</span>
+              <span class="rating-big-star" aria-hidden="true">★</span>
+            </div>
+            <div class="pixel-stars-row" aria-label="5 out of 5 stars">
+              <svg width="16" height="16" viewBox="0 0 9 9" shape-rendering="crispEdges" aria-hidden="true"><rect x="4" y="0" width="1" height="9" fill="currentColor"/><rect x="0" y="3" width="9" height="2" fill="currentColor"/><rect x="2" y="2" width="5" height="5" fill="currentColor"/><rect x="1" y="7" width="2" height="2" fill="currentColor"/><rect x="6" y="7" width="2" height="2" fill="currentColor"/></svg>
+              <svg width="16" height="16" viewBox="0 0 9 9" shape-rendering="crispEdges" aria-hidden="true"><rect x="4" y="0" width="1" height="9" fill="currentColor"/><rect x="0" y="3" width="9" height="2" fill="currentColor"/><rect x="2" y="2" width="5" height="5" fill="currentColor"/><rect x="1" y="7" width="2" height="2" fill="currentColor"/><rect x="6" y="7" width="2" height="2" fill="currentColor"/></svg>
+              <svg width="16" height="16" viewBox="0 0 9 9" shape-rendering="crispEdges" aria-hidden="true"><rect x="4" y="0" width="1" height="9" fill="currentColor"/><rect x="0" y="3" width="9" height="2" fill="currentColor"/><rect x="2" y="2" width="5" height="5" fill="currentColor"/><rect x="1" y="7" width="2" height="2" fill="currentColor"/><rect x="6" y="7" width="2" height="2" fill="currentColor"/></svg>
+              <svg width="16" height="16" viewBox="0 0 9 9" shape-rendering="crispEdges" aria-hidden="true"><rect x="4" y="0" width="1" height="9" fill="currentColor"/><rect x="0" y="3" width="9" height="2" fill="currentColor"/><rect x="2" y="2" width="5" height="5" fill="currentColor"/><rect x="1" y="7" width="2" height="2" fill="currentColor"/><rect x="6" y="7" width="2" height="2" fill="currentColor"/></svg>
+              <svg width="16" height="16" viewBox="0 0 9 9" shape-rendering="crispEdges" aria-hidden="true"><rect x="4" y="0" width="1" height="9" fill="currentColor"/><rect x="0" y="3" width="9" height="2" fill="currentColor"/><rect x="2" y="2" width="5" height="5" fill="currentColor"/><rect x="1" y="7" width="2" height="2" fill="currentColor"/><rect x="6" y="7" width="2" height="2" fill="currentColor"/></svg>
+            </div>
+            <p class="rating-verified-meta">18 VERIFIED GOOGLE REVIEWS</p>
+            <span class="approved-badge">
+              <span class="badge-heart" aria-hidden="true">♥</span>
+              PLAYED &amp; APPROVED
+            </span>
+          </div>
+
+          <blockquote class="pull-quote-block">
+            <p class="pull-quote-text">
+              “Insane place with really good pricing. The owner is pretty cool too and has amazing playlists”
+            </p>
+            <footer class="pull-quote-author">
+              HRIDAY GANDHI <span class="pull-quote-role">· Local Guide · 5 ★</span>
+            </footer>
+          </blockquote>
+        </div>
+
+        <div class="reviews-strip reveal-item reveal-delay-1">
+          <article class="review-strip-item">
+            <p class="review-strip-quote">
+              “The place has a great vibe. It's a super chill place with great set up and games”
+            </p>
+            <div class="review-strip-meta">
+              <span>KEEGAN FERNANDES</span>
+              <span class="review-strip-stars" aria-label="5 stars">★★★★★</span>
+            </div>
+          </article>
+
+          <article class="review-strip-item">
+            <p class="review-strip-quote">
+              “Ambient and chill place to game and hangout, staff is pretty chill too”
+            </p>
+            <div class="review-strip-meta">
+              <span>VERIFIED VISITOR · GOOGLE</span>
+              <span class="review-strip-stars" aria-label="5 stars">★★★★★</span>
+            </div>
+          </article>
+
+          <article class="review-strip-item">
+            <p class="review-strip-quote">
+              “Chill owner, cool place to hang out, perfect location”
+            </p>
+            <div class="review-strip-meta">
+              <span>VERIFIED VISITOR · GOOGLE</span>
+              <span class="review-strip-stars" aria-label="5 stars">★★★★★</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         LEVEL 06: PLAYABLE RETRO MINI-GAME + SQUAD NIGHT TAKEOVER
+         ==================================================================== -->
+    <section id="arcade" class="level-section" data-level="arcade">
+      <div class="container">
+        <div class="section-header reveal-item">
+          <div class="section-heading-group">
+            <p class="pixel-eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              LVL 06 // ARCADE &amp; SQUAD TAKEOVERS
+            </p>
+            <h2 class="section-title">Warm Up Here. Take Over Live.</h2>
+            <p class="section-lead">
+              Stack blocks while your squad picks a time, or book an entire zone for birthdays, college nights, and LAN brackets.
+            </p>
+          </div>
+        </div>
+
+        <div class="arcade-split-grid">
+          <!-- Left: Playable Mini-Game — BACKSTREET STACKER -->
+          <section class="os-window reveal-item" aria-labelledby="stacker-win-title">
+            <div class="os-titlebar">
+              <div class="os-title-left">
+                <span class="os-app-square" aria-hidden="true"></span>
+                <span id="stacker-win-title">STACKER.ARC — BACKSTREET STACKER</span>
+              </div>
+              <div class="os-chrome-controls" aria-hidden="true">
+                <span class="os-chrome-box">_</span>
+                <span class="os-chrome-box">□</span>
+                <span class="os-chrome-box">×</span>
+              </div>
+            </div>
+
+            <div class="os-body">
+              <div class="stacker-layout">
+                <div class="stacker-stage-col">
+                  <div id="stacker-canvas-shell" class="stacker-canvas-shell">
+                    <canvas
+                      id="stacker-canvas"
+                      class="pixel-crisp"
+                      width="240"
+                      height="432"
+                      aria-label="Backstreet Stacker playable falling-block retro arcade game"
+                    ></canvas>
+                    <div id="stacker-overlay" class="stacker-overlay">
+                      <div id="stacker-overlay-title" class="stacker-overlay-title">BACKSTREET STACKER</div>
+                      <p id="stacker-overlay-sub" class="stacker-overlay-sub">PRESS START TO DROP BLOCKS</p>
+                    </div>
+                  </div>
+                  <p class="stacker-control-legend" aria-label="Keyboard controls">
+                    ← → MOVE &nbsp;•&nbsp; ↑ ROTATE &nbsp;•&nbsp; SPACE DROP
+                  </p>
+                </div>
+
+                <div class="stacker-sidebar">
+                  <div class="stacker-metrics">
+                    <div class="metric-tile">
+                      <span class="metric-label">SCORE</span>
+                      <span id="stacker-score" class="metric-value mono-num">0</span>
+                    </div>
+                    <div class="metric-tile">
+                      <span class="metric-label">BEST</span>
+                      <span id="stacker-best" class="metric-value is-gold mono-num">0</span>
+                    </div>
+                    <div class="metric-tile is-full">
+                      <span class="metric-label" style="margin: 0;">LINES CLEARED</span>
+                      <span id="stacker-lines" class="metric-value mono-num">0</span>
+                    </div>
+                  </div>
+
+                  <div class="next-piece-box">
+                    <span class="metric-label" style="margin: 0;">NEXT PIECE</span>
+                    <canvas id="stacker-next-canvas" width="72" height="48" class="pixel-crisp" aria-hidden="true"></canvas>
+                  </div>
+
+                  <div class="stacker-actions">
+                    <button type="button" id="stacker-start-btn" class="btn btn-gold btn-sm btn-start-full">START ▶</button>
+                    <button type="button" id="stacker-pause-btn" class="btn btn-outline btn-sm" disabled>PAUSE</button>
+                    <button type="button" id="stacker-reset-btn" class="btn btn-outline btn-sm">RESET</button>
+                  </div>
+
+                  <!-- Mobile & Pointer Touch Controls -->
+                  <div class="stacker-touch-pad" role="group" aria-label="Mini-game touch controls">
+                    <button type="button" class="touch-key" data-stacker-action="left" aria-label="Move left">◀</button>
+                    <button type="button" class="touch-key" data-stacker-action="rotate" aria-label="Rotate piece">↻</button>
+                    <button type="button" class="touch-key" data-stacker-action="right" aria-label="Move right">▶</button>
+                    <button type="button" class="touch-key" data-stacker-action="down" aria-label="Soft drop">▼</button>
+                    <button type="button" class="touch-key touch-key-drop" data-stacker-action="drop" aria-label="Hard drop">⤓ HARD DROP</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Conversion Twist: Brag Score on WhatsApp -->
+              <div id="stacker-brag-banner" class="brag-banner" hidden>
+                <p class="brag-copy">
+                  HIGH SCORE LOGGED: <strong id="stacker-brag-points">0 PTS</strong>
+                </p>
+                <button type="button" id="stacker-brag-btn" class="btn btn-gold btn-sm">
+                  BRAG SCORE ON WHATSAPP ▶
+                </button>
+              </div>
+            </div>
+          </section>
+
+          <!-- Right: SQUAD_MODE.EXE — Squad Night & Full-Zone Takeover -->
+          <section class="os-window reveal-item reveal-delay-1" aria-labelledby="squad-win-title">
+            <div class="os-titlebar">
+              <div class="os-title-left">
+                <span class="os-app-square is-terracotta" aria-hidden="true"></span>
+                <span id="squad-win-title">SQUAD_MODE.EXE — GROUP TAKEOVERS</span>
+              </div>
+              <div class="os-chrome-controls" aria-hidden="true">
+                <span class="os-chrome-box">_</span>
+                <span class="os-chrome-box">□</span>
+                <span class="os-chrome-box">×</span>
+              </div>
+            </div>
+
+            <div class="os-body">
+              <p class="squad-intro">
+                Planning a post-exam night, birthday session, or college LAN bracket in South Mumbai? Select a full-zone takeover preset below and lock it in directly over WhatsApp.
+              </p>
+
+              <div id="squad-presets-list" class="squad-presets" role="radiogroup" aria-label="Squad Takeover Presets">
+                <!-- Populated from js/data.js SQUAD_PRESETS -->
+              </div>
+
+              <div class="squad-perks">
+                <span>✓ ZERO WAIT ON RESERVED RIGS</span>
+                <span>✓ LATE-NIGHT SLOTS TIL 4 AM</span>
+                <span>✓ PRE-LOAD CUSTOM TOURNAMENT TITLES</span>
+              </div>
+
+              <div class="squad-cta-row">
+                <button type="button" id="squad-sync-btn" class="btn btn-primary">
+                  PLAN SQUAD TAKEOVER ▶
+                </button>
+                <a
+                  id="squad-wa-direct"
+                  href="https://wa.me/917045475858?text=Hey%20Backstreet%20Studios!%20Planning%20a%20Squad%20Takeover%20at%20Churchgate."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-outline"
+                  data-sfx="click"
+                >
+                  WHATSAPP GROUP INQUIRY
+                </a>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         LEVEL 07: SPINNING PIXEL CHURCHGATE RADAR + WHATSAPP BOOKING
+         ==================================================================== -->
+    <section id="book" class="level-section" data-level="book">
+      <div class="container">
+        <div class="section-header reveal-item">
+          <div class="section-heading-group">
+            <p class="pixel-eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              LVL 07 // LOCK YOUR SLOT
+            </p>
+            <h2 class="section-title">Book on WhatsApp. Drop In.</h2>
+            <p class="section-lead">
+              No payment gateway friction. Build your slot details here and send a pre-formatted booking message straight to the desk.
+            </p>
+          </div>
+        </div>
+
+        <div class="booking-grid">
+          <!-- Left: BOOK_SLOT.EXE -->
+          <section id="book-slot-window" class="os-window reveal-item" aria-labelledby="book-win-title">
+            <div class="os-titlebar">
+              <div class="os-title-left">
+                <span class="os-app-square is-emerald" aria-hidden="true"></span>
+                <span id="book-win-title">BOOK_SLOT.EXE — WHATSAPP BUILDER</span>
+              </div>
+              <div class="os-chrome-controls" aria-hidden="true">
+                <span class="os-chrome-box">_</span>
+                <span class="os-chrome-box">□</span>
+                <span class="os-chrome-box">×</span>
+              </div>
+            </div>
+
+            <div class="os-body">
+              <div id="booking-sync-banner" class="sync-banner" hidden>
+                <span id="booking-sync-text">SYNCED FROM SPLIT_BILL.APP</span>
+                <button type="button" id="booking-sync-clear" class="sync-clear-btn">CLEAR</button>
+              </div>
+
+              <form id="booking-form" class="booking-form" novalidate>
+                <div class="form-row-2">
+                  <div class="form-field">
+                    <label for="book-name" class="form-label">YOUR NAME *</label>
+                    <input
+                      type="text"
+                      id="book-name"
+                      name="name"
+                      class="form-control"
+                      placeholder="e.g. Aarav"
+                      autocomplete="name"
+                      required
+                    >
+                    <span id="err-name" class="field-error" role="alert"></span>
+                  </div>
+
+                  <div class="form-field">
+                    <label for="book-zone" class="form-label">ZONE / TAKEOVER TYPE *</label>
+                    <select id="book-zone" name="zone" class="form-control" required>
+                      <option value="PS5 Lounge">PS5 Lounge (₹300/hr)</option>
+                      <option value="High-FPS PC Arena">High-FPS PC Arena (₹150/hr)</option>
+                      <option value="Pool Lounge">Pool Lounge (₹600/hr · ₹200/frame)</option>
+                      <option value="Squad: 10–16 PC LAN Block">Squad: 10–16 PC LAN Block</option>
+                      <option value="Squad: All 5 PS5 Lounges">Squad: All 5 PS5 Lounges</option>
+                      <option value="Squad: Both Pool Tables">Squad: Both Pool Tables</option>
+                      <option value="Multi-Zone / Custom Hangout">Multi-Zone / Custom Hangout</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="form-row-2">
+                  <div class="form-field">
+                    <label for="book-date" class="form-label">DATE *</label>
+                    <input type="date" id="book-date" name="date" class="form-control" required>
+                    <span id="err-date" class="field-error" role="alert"></span>
+                  </div>
+
+                  <div class="form-field">
+                    <label for="book-time" class="form-label">PREFERRED TIME (12 PM – 3 AM) *</label>
+                    <select id="book-time" name="time" class="form-control" required>
+                      <option value="12:00 PM">12:00 PM</option>
+                      <option value="1:00 PM">1:00 PM</option>
+                      <option value="2:00 PM">2:00 PM</option>
+                      <option value="3:00 PM">3:00 PM</option>
+                      <option value="4:00 PM">4:00 PM</option>
+                      <option value="5:00 PM">5:00 PM</option>
+                      <option value="6:00 PM">6:00 PM</option>
+                      <option value="7:00 PM">7:00 PM</option>
+                      <option value="8:00 PM">8:00 PM</option>
+                      <option value="9:00 PM" selected>9:00 PM</option>
+                      <option value="10:00 PM">10:00 PM</option>
+                      <option value="11:00 PM">11:00 PM (After-Hours)</option>
+                      <option value="12:00 AM">12:00 AM (After-Hours)</option>
+                      <option value="1:00 AM">1:00 AM (After-Hours)</option>
+                      <option value="2:00 AM">2:00 AM (After-Hours)</option>
+                      <option value="3:00 AM">3:00 AM (Last Slot)</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="form-row-2">
+                  <div class="form-field">
+                    <label for="book-duration" class="form-label">DURATION</label>
+                    <select id="book-duration" name="duration" class="form-control">
+                      <option value="30 Mins">30 Mins</option>
+                      <option value="1 Hour" selected>1 Hour</option>
+                      <option value="2 Hours">2 Hours</option>
+                      <option value="3 Hours">3 Hours</option>
+                      <option value="4+ Hours">4+ Hours</option>
+                      <option value="Per Frame (10m max)">Per Frame (Pool · 10m max)</option>
+                    </select>
+                  </div>
+
+                  <div class="form-field">
+                    <label for="book-squad" class="form-label">SQUAD SIZE (PLAYERS)</label>
+                    <input
+                      type="number"
+                      id="book-squad"
+                      name="squad"
+                      class="form-control mono-num"
+                      min="1"
+                      max="30"
+                      value="4"
+                    >
+                  </div>
+                </div>
+
+                <div id="book-setup-row" class="form-row-2">
+                  <div class="form-field">
+                    <label for="book-units" class="form-label">RIGS / TABLES / LOUNGES</label>
+                    <input
+                      type="text"
+                      id="book-units"
+                      name="units"
+                      class="form-control"
+                      placeholder="e.g. 1 PS5 Lounge / 4 PCs / 1 Table"
+                      value="1 PS5 Lounge"
+                    >
+                  </div>
+
+                  <div id="book-extra-wrap" class="form-field">
+                    <label for="book-extra-controllers" class="form-label">EXTRA CONTROLLERS (PS5)</label>
+                    <select id="book-extra-controllers" name="extraControllers" class="form-control">
+                      <option value="0" selected>0 Extra Controllers</option>
+                      <option value="1">+1 Extra Controller</option>
+                      <option value="2">+2 Extra Controllers</option>
+                      <option value="3">+3 Extra Controllers</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="form-field">
+                  <label for="book-notes" class="form-label">SPECIAL REQUESTS / PRE-LOAD GAMES / HIGH SCORE</label>
+                  <textarea
+                    id="book-notes"
+                    name="notes"
+                    class="form-control"
+                    placeholder="Optional: game pre-load requests, split-bill summary, or Stacker score..."
+                  ></textarea>
+                </div>
+
+                <div class="booking-submit-row">
+                  <button type="submit" class="btn btn-primary">
+                    CONFIRM ON WHATSAPP ▶
+                  </button>
+                  <a href="tel:+917045475858" class="call-fallback-link">
+                    Or call +91 70454 75858
+                  </a>
+                </div>
+
+                <div id="booking-confirm-box" class="booking-confirm-box" hidden aria-live="polite">
+                  <div class="booking-confirm-title">✓ WHATSAPP MESSAGE READY</div>
+                  <p id="booking-confirm-summary" class="booking-confirm-text"></p>
+                  <div class="booking-confirm-links">
+                    <a
+                      id="booking-wa-fallback"
+                      href="https://wa.me/917045475858"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="btn btn-gold btn-sm"
+                    >
+                      OPEN WHATSAPP ▶
+                    </a>
+                    <a href="tel:+917045475858" class="btn btn-outline btn-sm">
+                      CALL DESK
+                    </a>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </section>
+
+          <!-- Right Stack: Spinning 3D Pixel Churchgate Radar + Verified Map -->
+          <div class="location-stack">
+            <!-- Top: RADAR_18N.SYS -->
+            <section class="os-window reveal-item reveal-delay-1" aria-labelledby="radar-win-title">
+              <div class="os-titlebar">
+                <div class="os-title-left">
+                  <span class="os-app-square is-blue" aria-hidden="true"></span>
+                  <span id="radar-win-title">RADAR_18N.SYS — CHURCHGATE PIN</span>
+                </div>
+                <div class="os-chrome-controls" aria-hidden="true">
+                  <span class="os-chrome-box">_</span>
+                  <span class="os-chrome-box">□</span>
+                  <span class="os-chrome-box">×</span>
+                </div>
+              </div>
+              <div class="os-body radar-body">
+                <div class="radar-canvas-box">
+                  <canvas
+                    id="churchgate-radar-canvas"
+                    class="pixel-crisp"
+                    width="98"
+                    height="98"
+                    aria-label="Spinning 3D pixel-dot radar globe pinned to Churchgate, Mumbai"
+                  ></canvas>
+                </div>
+                <div class="radar-telemetry">
+                  <span class="radar-pin-tag">
+                    <span class="radar-beacon-dot" aria-hidden="true"></span>
+                    SIGNAL LOCKED · MUMBAI
+                  </span>
+                  <h3 class="radar-location-title">CHURCHGATE • MOTI MAHAL • NEAR A4 EXIT</h3>
+                  <p class="radar-coords mono-num">18.93° N, 72.82° E · PIN 400020</p>
+                  <p class="radar-landmark">
+                    Steps away from Churchgate Station A4 exit — Ground Floor, Moti Mahal, 12.
+                  </p>
+                </div>
+              </div>
+            </section>
+
+            <!-- Bottom: LOCATOR.MAP -->
+            <section class="os-window reveal-item reveal-delay-2" aria-labelledby="map-win-title">
+              <div class="os-titlebar">
+                <div class="os-title-left">
+                  <span class="os-app-square" aria-hidden="true"></span>
+                  <span id="map-win-title">LOCATOR.MAP — MOTI MAHAL, CHURCHGATE</span>
+                </div>
+                <div class="os-chrome-controls" aria-hidden="true">
+                  <span class="os-chrome-box">_</span>
+                  <span class="os-chrome-box">□</span>
+                  <span class="os-chrome-box">×</span>
+                </div>
+              </div>
+
+              <div class="map-frame-wrap">
+                <iframe
+                  title="Backstreet Studios Location Map — Moti Mahal, Churchgate, Mumbai"
+                  class="map-iframe"
+                  src="https://maps.google.com/maps?q=Moti%20Mahal,%20Churchgate,%20Mumbai,%20Maharashtra%20400020&ll=18.9322,72.8264&z=16&output=embed"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  allowfullscreen
+                ></iframe>
+              </div>
+
+              <div class="os-body location-details">
+                <p class="location-address">
+                  Ground Floor, Moti Mahal, 12, near A4 exit, Churchgate, Mumbai, Maharashtra 400020
+                </p>
+
+                <div class="location-info-grid">
+                  <div>
+                    <span class="info-kv-label">DAILY HOURS</span>
+                    <span class="info-kv-val">12:00 PM – 4:00 AM IST</span>
+                  </div>
+                  <div>
+                    <span class="info-kv-label">PHONE / WHATSAPP</span>
+                    <span class="info-kv-val">
+                      <a href="tel:+917045475858">+91 70454 75858</a>
+                    </span>
+                  </div>
+                  <div class="info-kv-full">
+                    <span class="info-kv-label">INSTAGRAM</span>
+                    <span class="info-kv-val">
+                      <a
+                        href="https://www.instagram.com/the.backstreet.studios/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >@the.backstreet.studios</a>
+                    </span>
+                  </div>
+                </div>
+
+                <div class="location-actions-row">
+                  <a
+                    href="https://www.google.com/maps/search/?api=1&query=Moti+Mahal,+12,+Churchgate,+Mumbai,+Maharashtra+400020"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-outline btn-sm location-action-btn"
+                    data-sfx="click"
+                  >
+                    GET DIRECTIONS ↗
+                  </a>
+
+                  <a
+                    href="https://www.instagram.com/the.backstreet.studios/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-outline btn-sm location-action-btn btn-insta"
+                    data-sfx="click"
+                  >
+                    INSTAGRAM ↗
+                  </a>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       HD CRT LIGHTBOX MODAL
+       ====================================================================== -->
+  <div
+    id="crt-lightbox"
+    class="lightbox-backdrop"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightbox-title"
+    hidden
+  >
+    <div class="os-window lightbox-window">
+      <div class="os-titlebar">
+        <div class="os-title-left">
+          <span class="os-app-square is-blue" aria-hidden="true"></span>
+          <span id="lightbox-title">VIEWER.EXE — HD ARCHIVE</span>
+        </div>
+        <button type="button" id="lightbox-close" class="lightbox-close-btn" aria-label="Close lightbox">×</button>
+      </div>
+      <div class="lightbox-stage">
+        <img id="lightbox-img" src="" alt="">
+      </div>
+      <div class="lightbox-footer">
+        <div>
+          <div id="lightbox-filename" class="lightbox-caption-title"></div>
+          <div id="lightbox-caption" class="lightbox-caption-desc"></div>
+        </div>
+        <div class="lightbox-nav">
+          <span id="lightbox-counter" class="mono-num" style="font-size: 0.78rem; color: var(--text-muted); margin-right: 0.35rem;">01 / 08</span>
+          <button type="button" id="lightbox-prev" class="btn btn-outline btn-sm" aria-label="Previous photo">◀ PREV</button>
+          <button type="button" id="lightbox-next" class="btn btn-outline btn-sm" aria-label="Next photo">NEXT ▶</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       FOOTER
+       ====================================================================== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img
+            src="assets/images/Logo_no_BG.jpg"
+            alt="Backstreet Studios"
+            class="footer-logo"
+            width="172"
+            height="44"
+          >
+          <p class="footer-tagline">
+            Late-night gaming cafe, 5 dedicated PS5 lounges, 16 high-FPS PC rigs, and 2 full-size pool tables in Churchgate, Mumbai.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-col-title">LEVEL SELECT</h3>
+          <ul class="footer-links">
+            <li><a href="#top">01 / Start</a></li>
+            <li><a href="#zones">02 / Zones</a></li>
+            <li><a href="#system">03 / Rates &amp; Split Bill</a></li>
+            <li><a href="#gallery">04 / Gallery</a></li>
+            <li><a href="#reviews">05 / Reviews (5.0 ★)</a></li>
+            <li><a href="#arcade">06 / Arcade &amp; Squad</a></li>
+            <li><a href="#book">07 / Book &amp; Directions</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col-title">DESK &amp; HOURS</h3>
+          <div class="footer-contact-list">
+            <span>Ground Floor, Moti Mahal, 12, near A4 exit, Churchgate, Mumbai 400020</span>
+            <span>Open Daily (Sun – Sat) · 12:00 PM – 4:00 AM IST</span>
+            <a href="tel:+917045475858">+91 70454 75858</a>
+            <a href="https://wa.me/917045475858" target="_blank" rel="noopener noreferrer">WhatsApp Desk ↗</a>
+            <a href="https://www.instagram.com/the.backstreet.studios/" target="_blank" rel="noopener noreferrer">
+              Instagram @the.backstreet.studios ↗
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Backstreet Studios • Churchgate, Mumbai</span>
+        <span>5.0 ★ (18 GOOGLE REVIEWS) · OPEN TIL 4 AM</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Action Bar (< 768px) -->
+  <div class="mobile-sticky-bar" aria-label="Quick Contact Actions">
+    <a href="tel:+917045475858" class="btn btn-outline">CALL NOW</a>
+    <a href="#book" class="btn btn-primary" data-sfx="click">BOOK ON WHATSAPP</a>
+  </div>
+
+  <!-- Modular Scripts (Order Preserved, Zero External JS Dependencies) -->
+  <script defer src="js/data.js"></script>
+  <script defer src="js/sfx.js"></script>
+  <script defer src="js/pixel-art.js"></script>
+  <script defer src="js/minigame.js"></script>
+  <script defer src="js/calculator.js"></script>
+  <script defer src="js/main.js"></script>
+</body>
+</html>

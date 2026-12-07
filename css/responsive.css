@@ -1,0 +1,279 @@
+/* ==========================================================================
+   Backstreet Studios — Responsive Rules (Tablet + Mobile 390px+)
+   ========================================================================== */
+
+/* Preserve breathing room for Right-Edge Pac-Man Rail on Desktop */
+@media (min-width: 960px) {
+  .container {
+    padding-right: clamp(3.75rem, 5.5vw, 4.75rem);
+  }
+}
+
+/* Medium / Laptop Breakpoint */
+@media (max-width: 1120px) {
+  .arcade-split-grid,
+  .booking-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stacker-layout {
+    justify-content: center;
+  }
+
+  .os-cascade-top {
+    grid-template-columns: 1fr;
+  }
+
+  .os-window-calc {
+    margin-top: 0;
+  }
+
+  .os-window-games {
+    max-width: 100%;
+  }
+}
+
+/* Tablet & Below (< 960px): Hide Right-Edge Rail, Adapt Nav & Cards */
+@media (max-width: 959px) {
+  .pacman-rail {
+    display: none;
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .nav-menu-toggle {
+    display: inline-flex;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 2.25rem;
+  }
+
+  .zone-fan-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding-block: 0.5rem 0.5rem;
+  }
+
+  .zone-fan-grid.is-fanned .zone-card,
+  .zone-fan-grid.is-fanned .zone-card:hover {
+    transform: none;
+  }
+
+  .zone-card:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .reviews-top-grid {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+
+  .reviews-strip {
+    grid-template-columns: 1fr;
+  }
+
+  .review-strip-item {
+    padding: 1.25rem 0;
+  }
+
+  .review-strip-item + .review-strip-item {
+    padding-left: 0;
+    border-left: none;
+    border-top: 1px solid var(--border-subtle);
+  }
+
+  .games-directory {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Mobile (< 768px): Sticky Action Bar, HUD Clearance & Touch Ergonomics */
+@media (max-width: 767px) {
+  :root {
+    --nav-height: 64px;
+    --section-pad-y: 3.6rem;
+  }
+
+  body {
+    padding-bottom: 66px;
+  }
+
+  .brand-logo {
+    height: 30px;
+  }
+
+  .nav-cta {
+    display: none;
+  }
+
+  .status-pill {
+    font-size: 0.56rem;
+    padding: 0.36rem 0.55rem;
+  }
+
+  .hero-section {
+    padding-top: 2.4rem;
+    padding-bottom: 3.25rem;
+  }
+
+  .hero-title {
+    font-size: clamp(1.95rem, 8.2vw, 2.65rem);
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .rpg-hud-bar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .rpg-speech-bubble::before {
+    display: none;
+  }
+
+  .zone-fan-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .zone-card:last-child {
+    grid-column: auto;
+  }
+
+  /* Gallery Clean Mobile Editorial Stack */
+  .gallery-grid,
+  .gallery-grid[data-filter='all'] {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .gallery-grid[data-filter='all'] .gallery-item,
+  .gallery-grid:not([data-filter='all']) .gallery-item,
+  .gallery-grid[data-filter='pool'] .gallery-item {
+    grid-column: 1 / -1 !important;
+    grid-row: auto !important;
+    max-width: 100%;
+  }
+
+  .gallery-grid[data-filter='all'] .gallery-item[data-slot='hero-pool'] .gallery-photo-box {
+    aspect-ratio: 4 / 5;
+  }
+
+  .receipt-totals {
+    grid-template-columns: 1fr;
+  }
+
+  .receipt-split-box {
+    text-align: left;
+  }
+
+  /* Mini-game Centered Mobile Layout with Prominent Touch Pad */
+  .stacker-layout {
+    grid-template-columns: 1fr;
+    justify-items: center;
+  }
+
+  .stacker-stage-col {
+    width: 100%;
+  }
+
+  .stacker-canvas-shell {
+    width: min(260px, 100%);
+    height: auto;
+    aspect-ratio: 10 / 18;
+  }
+
+  .stacker-sidebar {
+    width: 100%;
+  }
+
+  .stacker-control-legend {
+    display: none;
+  }
+
+  .form-row-2,
+  .location-info-grid,
+  .radar-body {
+    grid-template-columns: 1fr;
+  }
+
+  .radar-canvas-box {
+    margin-inline: auto;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+
+  /* Show Mobile Sticky Bar */
+  .mobile-sticky-bar {
+    display: flex;
+  }
+
+  /* Lift Collapsible HUD cleanly above Mobile Sticky Bar (Zero Overlap!) */
+  .arcade-hud {
+    left: 12px;
+    bottom: 76px;
+    max-width: calc(100vw - 24px);
+  }
+
+  .hud-btn {
+    min-height: 36px;
+    padding: 0 0.54rem;
+    font-size: 0.58rem;
+  }
+
+  .hud-btn.hud-power {
+    padding-inline: 0.5rem;
+  }
+}
+
+/* Compact 390px Phone Tuning */
+@media (max-width: 420px) {
+  .container {
+    padding-inline: 1rem;
+  }
+
+  .status-pill .status-text-long {
+    display: none;
+  }
+
+  .calc-tabs {
+    grid-template-columns: 1fr;
+  }
+
+  .calc-tabs.duration-tabs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hud-btn .hud-label-optional {
+    display: none;
+  }
+
+  .os-body {
+    padding: 1rem;
+  }
+
+  .pull-quote-block {
+    padding-left: 1rem;
+  }
+
+  .location-action-btn {
+    padding: 0.62rem 0.45rem;
+    font-size: 0.6rem;
+  }
+}
